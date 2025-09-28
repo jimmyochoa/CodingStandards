@@ -1,0 +1,8 @@
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+    "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+    <!-- Suprime todas las reglas para archivos que terminan en Test.java -->
+    <suppress files=".*Test\.java" checks=".*"/>
+</suppressions>
